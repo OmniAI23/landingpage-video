@@ -1,0 +1,8 @@
+{
+  "name": "Filmdirector-landing",
+  "description": "Lending page only ",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
